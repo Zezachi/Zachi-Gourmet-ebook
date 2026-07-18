@@ -1,0 +1,6 @@
+{
+  "name": "Zachi Gourmet - Ebook de Risotos",
+  "description": "Landing page moderna, responsiva e otimizada para conversão para a venda do eBook 'Risotos - A Maestria Culinária das Texturas e Sabores' do Chef Zé Zachi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
