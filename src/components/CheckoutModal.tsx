@@ -14,6 +14,7 @@ import {
   Copy, 
   Check 
 } from "lucide-react";
+import { IMAGES } from "../constants";
 
 interface CheckoutModalProps {
   isOpen: boolean;
@@ -168,7 +169,7 @@ export default function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
                 <div className="flex gap-4 p-4 bg-neutral-900/50 rounded-2xl border border-neutral-800/60">
                   <div className="w-16 h-20 rounded bg-neutral-800 overflow-hidden relative shadow-md flex-shrink-0">
                     <img 
-                      src="/src/assets/images/ebook_cover_1784372209027.jpg" 
+                      src={IMAGES.cover} 
                       alt="Risotos" 
                       className="w-full h-full object-cover"
                       referrerPolicy="no-referrer"
@@ -526,7 +527,7 @@ export default function CheckoutModal({ isOpen, onClose }: CheckoutModalProps) {
                 {/* eBook Mock Cover Preview in Success page */}
                 <div className="p-4 bg-neutral-900 rounded-2xl border border-neutral-800 inline-flex items-center gap-4 max-w-sm text-left">
                   <img
-                    src="/src/assets/images/ebook_cover_1784372209027.jpg"
+                    src={IMAGES.cover}
                     alt="Ebook Cover"
                     className="w-16 h-20 object-cover rounded shadow-md"
                     referrerPolicy="no-referrer"

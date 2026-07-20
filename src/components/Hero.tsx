@@ -53,19 +53,19 @@ export default function Hero({ onOpenCheckout }: HeroProps) {
             >
               <div className="flex items-center gap-2">
                 <div className="w-1.5 h-1.5 rounded-full bg-brand-orange" />
-                <span className="text-xs text-neutral-300 font-medium">Técnicas clássicas italianas</span>
+                <span className="text-xs text-neutral-300 font-medium">Chega de risotos empapados ou sem sabor</span>
               </div>
               <div className="flex items-center gap-2">
                 <div className="w-1.5 h-1.5 rounded-full bg-brand-orange" />
-                <span className="text-xs text-neutral-300 font-medium">Segredo da Mantecatura Perfeita</span>
+                <span className="text-xs text-neutral-300 font-medium">Aprenda o passo a passo definitivo do risoto perfeito</span>
               </div>
               <div className="flex items-center gap-2">
                 <div className="w-1.5 h-1.5 rounded-full bg-brand-orange" />
-                <span className="text-xs text-neutral-300 font-medium">Guia ilustrado de Caldos e Grãos</span>
+                <span className="text-xs text-neutral-300 font-medium">Receitas testadas e fáceis de reproduzir</span>
               </div>
               <div className="flex items-center gap-2">
                 <div className="w-1.5 h-1.5 rounded-full bg-brand-orange" />
-                <span className="text-xs text-neutral-300 font-medium">Entrega e download imediatos</span>
+                <span className="text-xs text-neutral-300 font-medium">Economize tempo e surpreenda com pratos memoráveis</span>
               </div>
             </motion.div>
 

@@ -1,14 +1,22 @@
 import { Chapter, Benefit, Testimonial, FAQItem, GalleryItem } from "./types";
+import coverImg from "./assets/images/ebook_cover_1784372209027.jpg";
+import logoImg from "./assets/images/zachi_gourmet_logo_1784372225326.jpg";
+import chefImg from "./assets/images/chef_ze_zachi_1784372240284.jpg";
+import baconImg from "./assets/images/risoto_bacon_carbonara_1784372257499.jpg";
+import funghiImg from "./assets/images/risoto_funghi_1784372272409.jpg";
+import riceTypesImg from "./assets/images/types_of_rice_1784372288526.jpg";
+import lemonImg from "./assets/images/risoto_limao_siciliano_1784372304945.jpg";
+import shrimpImg from "./assets/images/risoto_camarao_clean_1784402345677.jpg";
 
 export const IMAGES = {
-  cover: "/src/assets/images/ebook_cover_1784372209027.jpg",
-  logo: "/src/assets/images/zachi_gourmet_logo_1784372225326.jpg",
-  chef: "/src/assets/images/chef_ze_zachi_1784372240284.jpg",
-  bacon: "/src/assets/images/risoto_bacon_carbonara_1784372257499.jpg",
-  funghi: "/src/assets/images/risoto_funghi_1784372272409.jpg",
-  riceTypes: "/src/assets/images/types_of_rice_1784372288526.jpg",
-  lemon: "/src/assets/images/risoto_limao_siciliano_1784372304945.jpg",
-  shrimp: "/src/assets/images/risoto_camarao_clean_1784402345677.jpg"
+  cover: coverImg,
+  logo: logoImg,
+  chef: chefImg,
+  bacon: baconImg,
+  funghi: funghiImg,
+  riceTypes: riceTypesImg,
+  lemon: lemonImg,
+  shrimp: shrimpImg
 };
 
 export const BENEFITS: Benefit[] = [

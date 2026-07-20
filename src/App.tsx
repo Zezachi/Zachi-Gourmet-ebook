@@ -1,5 +1,4 @@
 import { useState } from "react";
-import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Benefits from "./components/Benefits";
 import Transformation from "./components/Transformation";
@@ -26,9 +25,6 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-brand-dark text-white font-sans antialiased overflow-x-hidden selection:bg-brand-orange selection:text-white">
-      {/* Navigation Top Header */}
-      <Header onOpenCheckout={handleOpenCheckout} />
-
       {/* Hero Presentation Fold */}
       <Hero onOpenCheckout={handleOpenCheckout} />
 
