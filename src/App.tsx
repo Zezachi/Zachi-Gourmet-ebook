@@ -10,11 +10,9 @@ import Testimonials from "./components/Testimonials";
 import OfferCard from "./components/OfferCard";
 import FAQ from "./components/FAQ";
 import Footer from "./components/Footer";
-import CheckoutModal from "./components/CheckoutModal";
 import { Timer } from "lucide-react";
 
 export default function App() {
-  const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
   const [currentDate, setCurrentDate] = useState("");
 
   useEffect(() => {
@@ -37,11 +35,7 @@ export default function App() {
   }, []);
 
   const handleOpenCheckout = () => {
-    setIsCheckoutOpen(true);
-  };
-
-  const handleCloseCheckout = () => {
-    setIsCheckoutOpen(false);
+    window.location.href = "https://pay.kiwify.com.br/BGMHhsy";
   };
 
   return (
@@ -88,9 +82,6 @@ export default function App() {
 
       {/* footer section */}
       <Footer />
-
-      {/* Interactive payment portal checkout */}
-      <CheckoutModal isOpen={isCheckoutOpen} onClose={handleCloseCheckout} />
     </div>
   );
 }
